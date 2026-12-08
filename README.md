@@ -37,3 +37,5 @@ Building practical projects and improving technical skills.
 This project monitors temperature and humidity using ESP32 and a DHT sensor. It sends WhatsApp alerts based on sensor readings.
 
 **Status:** Practical project.
+
+![ESP32 Project](IMG_20261207_141244.jpg)
