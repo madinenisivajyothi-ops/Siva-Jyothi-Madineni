@@ -38,4 +38,4 @@ This project monitors temperature and humidity using ESP32 and a DHT sensor. It 
 
 **Status:** Practical project.
 
-![ESP32 Project](IMG_20261207_141244.jpg)
+ESP32 Project](IMG_20261207_141244.jpg)](https://github.com/madinenisivajyothi-ops/Siva-Jyothi-Madineni/blob/main/README.md)
